@@ -1,0 +1,249 @@
+@import url("'https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'");
+body{
+  margin: 0;padding: 0;
+  font-family:poppins,sans-serif;
+  background-color: black;
+ 
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  height: 90vh;
+  background-color: black;
+  opacity: 0.54;
+  z-index: 1;
+}
+
+.head .btflex{
+  background-color: black;
+  z-index: -2;
+  }
+.bag{
+  background-image: url("image.png");
+  background-position: center;
+  background-size: cover;
+  background-;
+  background-repeat: no-repeat;
+  z-index: -1;
+  position: relative
+  opacity: ;
+}
+svg{
+  color:rgb("60, 15, 194");
+  }
+  .first
+  {
+    font-size: 43px;
+    font-weight: bold;
+    color: white;
+
+  }
+  .second{
+    font-size: large;
+    font-weight: bolder;
+    color: white;
+
+  }
+  .third{
+    font-size: large;
+    font-weight: bolder;
+    color: white;
+
+  }
+  .btflex{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:space-around;
+    text-align: center;
+    padding: 0 8%;
+  }
+  .head{
+    display: flex;
+    justify-content: space-between;
+  }
+  .but{
+    padding: 7px;
+    margin: 5px;
+    color: white;
+    border-radius: 8px;
+  }
+  .b1{
+    background-color: black;
+    
+  }
+  .b2{
+    background-color: rgb(226, 16, 16);
+    
+  }
+  .b3{
+    background-color: rgb(226, 16, 16);
+   
+    height: 100%;
+  }
+  input{
+    background-color: black;
+   
+    
+  }
+  input{ width: 30px;
+   
+  }
+
+.form-container input,
+.form-container button {
+  height: 100%;           /* same height */
+  padding: 2px 2px;
+  font-size: 16px;
+}
+
+
+.form-container input {
+            
+  min-width : 200px;       
+}
+
+.form-container button {
+  flex-shrink: 0;         /* button keeps its size */
+  cursor: pointer;
+}
+
+
+
+.cd{
+flex: 0 0 auto;
+  width: 120px;
+  height: 50px;
+  background: #222;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 4.5rem;
+  font-weight: bold;
+  padding-top: 220px;
+  padding-left: 0px;
+  padding-right: 75px;
+  color: #0a0909;
+  background-repeat: no-repeat;
+  margin: 5px;
+
+  .cd {
+  
+  border: 2px solid white;   /* ✅ border added */
+
+}
+
+  
+}
+.c1{
+background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABRhpHnfh6ia4QcotnBIjOTFL15LZcxTPjXf5VFU_E_ayrXSswVPM_vAfqrmSoUqf-gC_bRjsC6918GtEasl95dPq6PmppVAHtndE5xrFBIzsX0JVN6c9w-0AVT1lkdh3b6Xa.webp?r=2b8");
+}
+.c2{
+  background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcK02fNAXg4aOs5yvSF21rM5tNJUY_CpdHczoWzv6Jx9piGyD2nSXtuAhJZtzUWTXOynw38JtkN78cU5dHzG2K-cAJVvWhJcve-ChY3uorTAXlC5hgeaXvgLZLX4AAc6na5h.webp?r=c28&quot");
+}
+.c3{
+  background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABU73BvQjJgydQFEJ-vZZw9QtO8fL6lIxc71x9tOqxgDWh_BHokCWPIbGC5AxJjDk0D_sIH5KhmmYm9HLr3DKUXg8eo6nzF0rtSI.webp?r=d95&quot");
+}
+.c4{
+background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABaW57jWqw0Gs9gqgmW816THwyNfPqphIiruQRFy9KXtt9PTPJpB4kzDKriPcpNjPKCj0itu1Yfjl-CR8rGEokBHPKE4O9lZQHXHRRpUHEelwoKk8lOf4gqlws-HnR2iZeSk4.webp?r=609&quot");
+}
+.c5{
+  background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABW4CRQBTGOLc0WyihSpFMTOpyH2ehGTLXjUQK4Jmawmx11SukR4ffRUDng7u_YpZbAbyDcLEzN9bPQy8bf1qaY60J2VNo1VPkKwG2dCaZMYK91pMQqitdlJ0EL01ohzZtiO1.webp?r=4f3&quot");
+}
+.c6{
+background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABace3lfDYdvDP5GhS8n6Djz3jW0sjZtFLOYIGR9fQQS48CE1DC8PQ8-DlTy5qKPDPjeQcfX7AVJzFKz2zW2lsbUq5yiYN0g1NmTRk6F4dajOtAdVKLn_bBW6tGbQr22e74Mx.webp?r=fb9&quot");
+}
+.c7{
+background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYUCgDPIk4LvnEw_j-dC5ca65oxm4yP2Z7RFKlRcN6WYzCwNA4MhTNqTRrSAK9zND3cSjrYEpbQculmTCXPD09ZbvdCosdbuOjc.webp?r=062&quot");
+}
+.c8{
+  background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVVzJ7Q5ewWWr7Ju9Vpu5gUq1Guy_hTrvChxJceb-sKqWPiIs1YGHsy_iC2mNT5bKs2BepshCHriwd7IQhYM2HPuqd7MBfqMXFL8nXJshtQEi6-KAKZAcSvG7xE3daK4ABuC.webp?r=81a&quot");
+}
+.c9{
+  background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYGL4_ns5MGTE5-Yd3ZQVB5apyY9yxQ39lxjT_27ehdoGzrxRwNc4osgXEeifcv9yO_MgMySL-p6hMxtQZnIEkZmyglIJ7wm7ik.webp?r=c23&quot");
+}
+.c10{
+background-image: url("https://occ-0-6246-2164.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABWtQdcUd4n6VKz6HTm_IbI2cOq0VDU7fDQpomIXBLuCYqtJ4j8hj2pz7j6spnX2osjRgTMJQ9xkMieYZWqC6xC8G4tGlTLJBm3I.webp?r=cc2&quot"); ;
+}
+.cards{
+  display: flex;
+ overflow-x: auto;
+ overflow-y: hidden;
+width: 80%;
+scroll-behavior: smooth;
+margin: 80px;
+anchor-name: --cards;
+/* position: fixed; */
+ background-repeat: no-repeat;
+  padding-left: 23px;
+  background-color: black;
+}
+.cards p {
+  z-index: 0;
+  font-weight: bolder;
+  color: white;
+  padding-right: 86px;
+}
+.cards pre{
+  z-index: 1;
+  font-weight: bold;
+  color:white;
+
+}
+.cards::-webkit-scrollbar{
+  display: none;
+}
+.cards::scroll-button(right), .cards::scroll-button(left){
+  content: '>';
+  border: none;
+  background-color: rgb(60, 59, 61);
+  color:black ;
+  height: 100px;
+  width: 20px;
+  border-radius: 5%;
+  position: fixed;
+  position-anchor: --cards ;
+  position-area: right center;
+  translate: 50%;
+  
+}
+.cards::scroll-button(left){content: '<';
+position-area: left center;
+translate: 50%;}
+.cards::scroll-button(right):disabled, .cards::scroll-button(left):disabled{
+  opacity: 0.5;
+  
+}
+.parts{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  
+}
+.pa{
+  width: 20vw;
+  height: 40vh;
+  background-color: rgb(37, 3, 87);border-radius: 5px;
+  margin:24px 24px 96px;
+  padding: 12px 12px 12px ;
+  fon
+
+
+}
+@media (min-width: 600px) and (max-width: 880px) {
+  /* Your CSS here */
+ .card {
+    background-color: lightblue; /* Example change */
+  }
+
+ @media (min-width: 600px) and (max-width: 880px) {
+      body {
+        background-color: lightblue;
+        color: darkblue;
+      }
+    }

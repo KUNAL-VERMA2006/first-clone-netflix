@@ -1,0 +1,96 @@
+/* General page styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* top hero section */
+.bag {
+  background-color: black;
+  padding: 20px;
+}
+
+/* nav header */
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav button {
+  margin-left: 10px;
+}
+
+/* text in hero */
+.btflex {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.btflex .first {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btflex .second {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.btflex .third {
+  margin-bottom: 20px;
+}
+
+/* form section */
+.form-container {
+  display: flex;
+  justify-content: center;
+}
+
+.form-container input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 250px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.form-container button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+
+/* cards container */
+.cards {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* individual card */
+.cd {
+  flex: 0 0 auto;
+  width: 120px;
+  height: 150px;
+  background: #222;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
